@@ -1,0 +1,10 @@
+[
+    {
+        "id": "AFF001",
+        "module_id": "MOD001",
+        "prof_id": "USR002",
+        "groupe_id": "GRP001",
+        "type": "TP",
+        "duree": 90
+    }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "EDT001",
+    "seance_id": "AFF001",
+    "groupe_id": "GRP001",
+    "salle_id": "B11",
+    "jour": "Mercredi",
+    "creneau": "14:15-15:45"
+  },
+  {
+    "id": "EDT002",
+    "seance_id": "AFF002",
+    "groupe_id": "GRP001",
+    "salle_id": "B11",
+    "jour": "Mercredi",
+    "creneau": "16:00-17:30"
+  },
+  {
+    "id": "EDT003",
+    "seance_id": "AFF003",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Mardi",
+    "creneau": "09:00-10:30"
+  },
+  {
+    "id": "EDT004",
+    "seance_id": "AFF004",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Mardi",
+    "creneau": "10:45-12:15"
+  },
+  {
+    "id": "EDT005",
+    "seance_id": "AFF005",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Jeudi",
+    "creneau": "14:15-15:45"
+  },
+  {
+    "id": "EDT006",
+    "seance_id": "AFF006",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Jeudi",
+    "creneau": "16:00-17:30"
+  },
+  {
+    "id": "EDT007",
+    "seance_id": "AFF007",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Mercredi",
+    "creneau": "09:00-10:30"
+  },
+  {
+    "id": "EDT008",
+    "seance_id": "AFF008",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Mercredi",
+    "creneau": "10:45-12:15"
+  },
+  {
+    "id": "EDT009",
+    "seance_id": "AFF009",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Lundi",
+    "creneau": "12:30-14:00"
+  },
+  {
+    "id": "EDT010",
+    "seance_id": "AFF010",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Lundi",
+    "creneau": "14:15-15:45"
+  },
+  {
+    "id": "EDT011",
+    "seance_id": "AFF011",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Jeudi",
+    "creneau": "09:00-10:30"
+  },
+  {
+    "id": "EDT012",
+    "seance_id": "AFF012",
+    "groupe_id": "GRP001",
+    "salle_id": "E15",
+    "jour": "Jeudi",
+    "creneau": "10:45-12:15"
+  },
+  {
+    "id": "EDT013",
+    "seance_id": "AFF013",
+    "groupe_id": "GRP001",
+    "salle_id": "Amphi1",
+    "jour": "Vendredi",
+    "creneau": "14:15-15:45"
+  },
+  {
+    "id": "EDT014",
+    "seance_id": "AFF014",
+    "groupe_id": "GRP001",
+    "salle_id": "Amphi1",
+    "jour": "Vendredi",
+    "creneau": "16:00-17:30"
+  }
+]

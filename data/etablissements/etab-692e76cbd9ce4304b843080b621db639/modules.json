@@ -1,0 +1,9 @@
+[
+    {
+        "id": "MOD001",
+        "code": "MED-ANA",
+        "nom": "Anatomie",
+        "filiere_id": "FIL001",
+        "volume_horaire": 30
+    }
+]

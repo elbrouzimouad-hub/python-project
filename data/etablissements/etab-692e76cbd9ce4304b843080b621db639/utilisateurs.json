@@ -1,0 +1,23 @@
+[
+    {
+        "id": "USR001",
+        "nom": "Administrateur Médecine",
+        "email": "admin.med@example.test",
+        "password": "pbkdf2_sha256$6191ed550b88b0cec170d3315937e5d2$b63b9fb91bcf090d1354e9b23554f436ef9c407d5a9d5a62b9c92968d5fe180a",
+        "role": "admin"
+    },
+    {
+        "id": "USR002",
+        "nom": "Professeur Anatomie",
+        "role": "prof",
+        "email": "prof.med@example.test",
+        "password": "pbkdf2_sha256$3d5aea6a0bd6cd1b631554f98d66d85d$7686c80a5e224e2e1644c84f11a52b2bc428720d82a3eb2cd7f776e7cd53f065"
+    },
+    {
+        "id": "USR003",
+        "nom": "Étudiant Médecine",
+        "role": "etudiant",
+        "email": "etudiant.med@example.test",
+        "password": "pbkdf2_sha256$f303e251d5021990975e1a49d336f777$fc320a9bfd645921376e02f209b5dd729db7c288e82513a657708f5d687115d3"
+    }
+]

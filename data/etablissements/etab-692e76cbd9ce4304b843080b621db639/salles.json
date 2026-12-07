@@ -1,0 +1,11 @@
+[
+    {
+        "id": "SAL001",
+        "nom": "Salle Anatomie",
+        "capacite": 30,
+        "type": "tp",
+        "equipements": [
+            "projecteur"
+        ]
+    }
+]

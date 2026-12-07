@@ -1,0 +1,93 @@
+[
+  {
+    "id": "USR001",
+    "nom": "Administrateur Démo",
+    "email": "admin.demo@example.test",
+    "password": "pbkdf2_sha256$cf3a644fa3238aba28f6e42225cf0abc$21f6ed0132d3a1f8e139f69fed9c2f7f4bc630e3a15e07b179a96b382d68bc8f",
+    "role": "admin"
+  },
+  {
+    "id": "USR002",
+    "nom": "Pr KHALI ISSA",
+    "email": "prof.demo@example.test",
+    "password": "pbkdf2_sha256$549a73486a68eef96d6a55b187921758$e299be632e1bf6cbdede9cbfebb8324cee7cfac0c91aa43ddaeaeabff25a9a35",
+    "role": "prof"
+  },
+  {
+    "id": "USR003",
+    "nom": "Étudiant S5 1 (démo)",
+    "email": "etudiant.demo@example.test",
+    "password": "pbkdf2_sha256$e2af0199c4ace393a467954b133cbded$13ebfe990862c31f64093d1f7b1514008b01e1e0f1e7208d64b8ce03f2fcae14",
+    "role": "etudiant"
+  },
+  {
+    "id": "USR004",
+    "nom": "Pr JEBARI",
+    "role": "prof",
+    "email": "prof.s5.4@example.test",
+    "password": "pbkdf2_sha256$2b363842c534f689ca491470dfda3ccb$a6955d4ae4cf1bc7d94f774b375bf92081a1cab3fe0ad3ebafe9db0696c0f0d1"
+  },
+  {
+    "id": "USR005",
+    "nom": "Pr AZMANI",
+    "role": "prof",
+    "email": "prof.s5.5@example.test",
+    "password": "pbkdf2_sha256$866d935832f8a97036c6864dcbb48000$8100d724c94a80b35e7a12548ae5e9980ab95d0df3beffd6254761e86b626e72"
+  },
+  {
+    "id": "USR006",
+    "nom": "Pr ELYUSUFI",
+    "role": "prof",
+    "email": "prof.s5.6@example.test",
+    "password": "pbkdf2_sha256$0e7a08af2bd9afbbf4ed5dabf1c98eed$8ac971071c0e73438eb5892810c476ae5a89fe40890c4317258dfc12ddbc788f"
+  },
+  {
+    "id": "USR007",
+    "nom": "Pr AIT KBIR",
+    "role": "prof",
+    "email": "prof.s5.7@example.test",
+    "password": "pbkdf2_sha256$e516c7b532d61a779d173600e414737c$d670bc5120c0b1207222d17fb32fe98534ea44f0a518f6b46d2a60f666908b56"
+  },
+  {
+    "id": "USR008",
+    "nom": "Pr BAIDA",
+    "role": "prof",
+    "email": "prof.s5.8@example.test",
+    "password": "pbkdf2_sha256$85576601529910a00898c24fc5d47558$1ebaca71bc25e2c2974906612e016b9135db30f9b6c2a9d4d452aa0130b4955b"
+  },
+  {
+    "id": "USR009",
+    "nom": "Pr BOUDRIKI SEMLALI",
+    "role": "prof",
+    "email": "prof.s5.9@example.test",
+    "password": "pbkdf2_sha256$80ec41f71de6fa7996d7a131851165e7$20e786a20ddc2da4db0edd7d40e5c0b5d3a0d55ccbe8dd2bef834046648f9aea"
+  },
+  {
+    "id": "USR010",
+    "nom": "TEC (intervenant à préciser)",
+    "role": "prof",
+    "email": "prof.s5.10@example.test",
+    "password": "pbkdf2_sha256$15a221c112160985a8c85102e11b672a$bda0d5894ea560020ebad507a7f0937425b31f07931aca79a69a6b55a41aba1c"
+  },
+  {
+    "id": "ETU2",
+    "nom": "Étudiant S5 2 (démo)",
+    "role": "etudiant",
+    "email": "etudiant.s5.2@example.test",
+    "password": "pbkdf2_sha256$f80533656271654c29794b01a0a293cd$f7d12f4fcf4026971ee05a2fb1195239592fc84aed9765d02d5b0448f70ea54a"
+  },
+  {
+    "id": "ETU3",
+    "nom": "Étudiant S5 3 (démo)",
+    "role": "etudiant",
+    "email": "etudiant.s5.3@example.test",
+    "password": "pbkdf2_sha256$6493cf26e624c01bd2d3568ac3cccf54$a31145e057afac4aab99c2f02528fcd11665f1302519b4246b2236a2928608b3"
+  },
+  {
+    "id": "ETU4",
+    "nom": "Étudiant S5 4 (démo)",
+    "role": "etudiant",
+    "email": "etudiant.s5.4@example.test",
+    "password": "pbkdf2_sha256$aae0f79dc170eda5740c37b2800647d7$486e7989451e5c3e55a3301dbb7da3e32ad54e28707f9c4266f910f3b955790b"
+  }
+]

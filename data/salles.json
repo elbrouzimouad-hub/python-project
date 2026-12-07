@@ -1,0 +1,23 @@
+[
+  {
+    "id": "E15",
+    "nom": "E15",
+    "capacite": 40,
+    "type": "cours",
+    "equipements": []
+  },
+  {
+    "id": "B11",
+    "nom": "B11",
+    "capacite": 40,
+    "type": "cours",
+    "equipements": []
+  },
+  {
+    "id": "Amphi1",
+    "nom": "Amphi1",
+    "capacite": 120,
+    "type": "amphi",
+    "equipements": []
+  }
+]

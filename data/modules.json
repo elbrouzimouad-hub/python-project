@@ -1,0 +1,51 @@
+[
+    {
+        "id": "ID_51",
+        "code": "ID_51",
+        "nom": "Introduction à l’intelligence artificielle",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_52",
+        "code": "ID_52",
+        "nom": "Python pour la science des données",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_53",
+        "code": "ID_53",
+        "nom": "Modélisation UML et Méthodes agiles",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_54",
+        "code": "ID_54",
+        "nom": "Développement Web dynamique et Sécurité",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_55",
+        "code": "ID_55",
+        "nom": "Théorie des graphes et Applications",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_56",
+        "code": "ID_56",
+        "nom": "Systèmes et Réseaux",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    },
+    {
+        "id": "ID_57",
+        "code": "ID_57",
+        "nom": "Entreprenariat",
+        "filiere_id": "FIL001",
+        "volume_horaire": 3
+    }
+]

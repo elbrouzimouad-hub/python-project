@@ -1,0 +1,114 @@
+[
+    {
+        "id": "AFF001",
+        "module_id": "ID_51",
+        "prof_id": "USR004",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF002",
+        "module_id": "ID_51",
+        "prof_id": "USR004",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF003",
+        "module_id": "ID_52",
+        "prof_id": "USR002",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF004",
+        "module_id": "ID_52",
+        "prof_id": "USR002",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF005",
+        "module_id": "ID_53",
+        "prof_id": "USR005",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF006",
+        "module_id": "ID_53",
+        "prof_id": "USR005",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF007",
+        "module_id": "ID_54",
+        "prof_id": "USR006",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF008",
+        "module_id": "ID_54",
+        "prof_id": "USR006",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF009",
+        "module_id": "ID_55",
+        "prof_id": "USR008",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF010",
+        "module_id": "ID_55",
+        "prof_id": "USR008",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF011",
+        "module_id": "ID_56",
+        "prof_id": "USR009",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF012",
+        "module_id": "ID_56",
+        "prof_id": "USR009",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    },
+    {
+        "id": "AFF013",
+        "module_id": "ID_57",
+        "prof_id": "USR010",
+        "groupe_id": "GRP001",
+        "type": "Cours",
+        "duree": 90
+    },
+    {
+        "id": "AFF014",
+        "module_id": "ID_57",
+        "prof_id": "USR010",
+        "groupe_id": "GRP001",
+        "type": "TD",
+        "duree": 90
+    }
+]
